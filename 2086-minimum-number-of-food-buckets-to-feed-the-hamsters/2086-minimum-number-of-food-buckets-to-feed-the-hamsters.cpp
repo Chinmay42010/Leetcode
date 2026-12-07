@@ -4,10 +4,11 @@ public:
         const int n = hamsters.size();
         int buckets = 0;
 
-        for(int i = 0; i < n; i++) {
-            if(hamsters[i] != 'H') continue;
+        for (int i = 0; i < n; i++) {
+            if (hamsters[i] != 'H')
+                continue;
 
-            if(i + 1 < n && hamsters[i + 1] == '.') {
+            if (i + 1 < n && hamsters[i + 1] == '.') {
                 buckets++;
                 i += 2;
             } else if (i > 0 && hamsters[i - 1] == '.') {
